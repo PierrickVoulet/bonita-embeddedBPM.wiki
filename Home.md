@@ -23,7 +23,7 @@ This repository is home to Bonita EmbeddedBPM which aims to provide suitable res
     * This can be done as usual with the resources provided in any bundle
     * This repository is based on Community edition
 
-## Resources
+## Developed Resources
 
 - [bonita-embedded-bpm](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/bonita-embedded-bpm) module
     * Contains all dependencies (see issues)
