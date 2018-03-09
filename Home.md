@@ -23,13 +23,18 @@ This repository is home to Bonita EmbeddedBPM which aims to provide suitable res
     * This can be done as usual with the resources provided in any bundle
     * This repository is based on Community edition
 
-## Package
+## Resources
 
-- Extension of existing PlatformSetupApplication
-    * Remove user interactions (H2 confirmation for example)
-    * Easy configuration
-- Build of standalone package with-all-dependencies or not (see limitations)
-- Integration tutorials
+- [bonita-embedded-bpm](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/bonita-embedded-bpm) module
+    * Contains all dependencies (see issues)
+    * Regroup extra development to ease the integration in any Custom Application
+- [sample-app](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/sample-app) module: example of how to integrate EmbeddedBPM into a basic Custom Application
+- [sample-web-app](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/sample-app) module: example of how to integrate EmbeddedBPM into a basic Web Application.
+- Documentation
+    * Each module has its own Wiki Page on GitHub
+    * Full description
+    * Technical explanations
+    * Tutorial on how to use it
 
 ## Limitations
 
