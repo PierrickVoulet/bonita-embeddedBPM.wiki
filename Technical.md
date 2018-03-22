@@ -51,65 +51,66 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 * Dependency tree
 
 ```
-+- org.bonitasoft.engine:bonita-client:jar:7.6.3:compile
-|  +- org.apache.httpcomponents:httpclient:jar:4.5.2:compile
-|  +- org.apache.httpcomponents:httpcore:jar:4.4.4:compile
-|  +- commons-logging:commons-logging:jar:1.2:compile
-|  +- com.thoughtworks.xstream:xstream:jar:1.4.10:compile
-|  +- xmlpull:xmlpull:jar:1.1.3.1:compile
-|  +- xpp3:xpp3_min:jar:1.1.4c:compile
-|  +- org.apache.httpcomponents:httpmime:jar:4.5.2:compile
-|  +- commons-codec:commons-codec:jar:1.7:compile
-|  \- org.bonitasoft.engine:bonita-common:jar:7.6.3:compile
-+- org.bonitasoft.engine:bonita-server:jar:7.6.3:compile
-|  +- commons-beanutils:commons-beanutils:jar:1.9.2:compile
-|  +- commons-collections:commons-collections:jar:3.2.2:compile
-|  +- com.fasterxml.jackson.core:jackson-databind:jar:2.9.0:compile
-|  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.9.0:compile
-|  +- com.fasterxml.jackson.core:jackson-core:jar:2.9.0:compile
-|  +- org.bonitasoft.platform:platform-setup:jar:7.6.3:compile
-|  +- ch.qos.logback:logback-classic:jar:1.1.3:compile
-|  +- ch.qos.logback:logback-core:jar:1.1.3:compile
-|  +- org.springframework:spring-tx:jar:4.3.7.RELEASE:compile
-|  +- org.springframework:spring-jdbc:jar:4.3.7.RELEASE:compile
-|  +- commons-cli:commons-cli:jar:1.2:compile
-|  +- org.bonitasoft.platform:platform-resources:jar:7.6.3:compile
-|  +- commons-io:commons-io:jar:2.5:compile
-|  +- org.springframework:spring-context:jar:4.3.7.RELEASE:compile
-|  +- org.springframework:spring-aop:jar:4.3.7.RELEASE:compile
-|  +- org.springframework:spring-beans:jar:4.3.7.RELEASE:compile
-|  +- org.springframework:spring-expression:jar:4.3.7.RELEASE:compile
-|  +- org.codehaus.groovy:groovy-all:jar:2.4.4:compile
-|  +- commons-fileupload:commons-fileupload:jar:1.2.2:compile
-|  +- org.springframework:spring-core:jar:4.3.7.RELEASE:compile
-|  +- org.hibernate:hibernate-entitymanager:jar:4.3.11.Final:compile
-|  +- org.jboss.logging:jboss-logging:jar:3.1.3.GA:compile
-|  +- org.jboss.logging:jboss-logging-annotations:jar:1.2.0.Beta1:compile
-|  +- dom4j:dom4j:jar:1.6.1:compile
-|  +- xml-apis:xml-apis:jar:1.0.b2:compile
-|  +- org.hibernate.common:hibernate-commons-annotations:jar:4.0.5.Final:compile
-|  +- org.hibernate.javax.persistence:hibernate-jpa-2.1-api:jar:1.0.0.Final:compile
-|  +- org.apache.commons:commons-lang3:jar:3.3.2:compile
-|  +- com.sun.xml.bind:jaxb-xjc:jar:2.2.7:compile
-|  +- com.sun.xml.bind:jaxb-core:jar:2.2.7:compile
-|  +- com.sun.istack:istack-commons-runtime:jar:2.16:compile
-|  +- org.eclipse.jdt.core.compiler:ecj:jar:4.6.1:compile
-|  +- org.javassist:javassist:jar:3.18.1-GA:compile
-|  +- net.sf.ehcache:ehcache-core:jar:2.4.7:compile
-|  +- org.apache.xbean:xbean-classloader:jar:3.7:compile
-|  +- org.hibernate:hibernate-core:jar:4.3.11.Final:compile
-|  +- antlr:antlr:jar:2.7.7:compile
-|  +- org.jboss:jandex:jar:1.1.0.Final:compile
-|  +- org.mindrot:jbcrypt:jar:0.3m:compile
-|  +- org.slf4j:slf4j-api:jar:1.6.1:compile
-|  +- org.quartz-scheduler:quartz:jar:2.2.1:compile
-|  +- c3p0:c3p0:jar:0.9.1.1:compile
-|  \- org.apache.commons:commons-collections4:jar:4.0:compile
-+- org.codehaus.btm:btm:jar:2.1.3:compile
-|  \- javax.transaction:jta:jar:1.1:compile
-+- com.jolbox:bonecp:jar:0.8.0.RELEASE:compile
-|  \- com.google.guava:guava:jar:15.0:compile
-+- junit:junit:jar:4.12:compile
-|  \- org.hamcrest:hamcrest-core:jar:1.3:compile
-\- com.h2database:h2:jar:1.3.170:test
+[INFO] org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
+[INFO] +- org.bonitasoft.engine:bonita-client:jar:7.6.3:compile
+[INFO] |  +- org.apache.httpcomponents:httpclient:jar:4.5.2:compile
+[INFO] |  +- org.apache.httpcomponents:httpcore:jar:4.4.4:compile
+[INFO] |  +- commons-logging:commons-logging:jar:1.2:compile
+[INFO] |  +- com.thoughtworks.xstream:xstream:jar:1.4.10:compile
+[INFO] |  +- xmlpull:xmlpull:jar:1.1.3.1:compile
+[INFO] |  +- xpp3:xpp3_min:jar:1.1.4c:compile
+[INFO] |  +- org.apache.httpcomponents:httpmime:jar:4.5.2:compile
+[INFO] |  +- commons-codec:commons-codec:jar:1.7:compile
+[INFO] |  \- org.bonitasoft.engine:bonita-common:jar:7.6.3:compile
+[INFO] +- org.bonitasoft.engine:bonita-server:jar:7.6.3:compile
+[INFO] |  +- commons-beanutils:commons-beanutils:jar:1.9.2:compile
+[INFO] |  +- commons-collections:commons-collections:jar:3.2.2:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.9.0:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.9.0:compile
+[INFO] |  +- com.fasterxml.jackson.core:jackson-core:jar:2.9.0:compile
+[INFO] |  +- org.bonitasoft.platform:platform-setup:jar:7.6.3:compile
+[INFO] |  +- ch.qos.logback:logback-classic:jar:1.1.3:compile
+[INFO] |  +- ch.qos.logback:logback-core:jar:1.1.3:compile
+[INFO] |  +- org.springframework:spring-tx:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.springframework:spring-jdbc:jar:4.3.7.RELEASE:compile
+[INFO] |  +- commons-cli:commons-cli:jar:1.2:compile
+[INFO] |  +- org.bonitasoft.platform:platform-resources:jar:7.6.3:compile
+[INFO] |  +- commons-io:commons-io:jar:2.5:compile
+[INFO] |  +- org.springframework:spring-context:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.springframework:spring-aop:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.springframework:spring-beans:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.springframework:spring-expression:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.codehaus.groovy:groovy-all:jar:2.4.4:compile
+[INFO] |  +- commons-fileupload:commons-fileupload:jar:1.2.2:compile
+[INFO] |  +- org.springframework:spring-core:jar:4.3.7.RELEASE:compile
+[INFO] |  +- org.hibernate:hibernate-entitymanager:jar:4.3.11.Final:compile
+[INFO] |  +- org.jboss.logging:jboss-logging:jar:3.1.3.GA:compile
+[INFO] |  +- org.jboss.logging:jboss-logging-annotations:jar:1.2.0.Beta1:compile
+[INFO] |  +- dom4j:dom4j:jar:1.6.1:compile
+[INFO] |  +- xml-apis:xml-apis:jar:1.0.b2:compile
+[INFO] |  +- org.hibernate.common:hibernate-commons-annotations:jar:4.0.5.Final:compile
+[INFO] |  +- org.hibernate.javax.persistence:hibernate-jpa-2.1-api:jar:1.0.0.Final:compile
+[INFO] |  +- org.apache.commons:commons-lang3:jar:3.3.2:compile
+[INFO] |  +- com.sun.xml.bind:jaxb-xjc:jar:2.2.7:compile
+[INFO] |  +- com.sun.xml.bind:jaxb-core:jar:2.2.7:compile
+[INFO] |  +- com.sun.istack:istack-commons-runtime:jar:2.16:compile
+[INFO] |  +- org.eclipse.jdt.core.compiler:ecj:jar:4.6.1:compile
+[INFO] |  +- org.javassist:javassist:jar:3.18.1-GA:compile
+[INFO] |  +- net.sf.ehcache:ehcache-core:jar:2.4.7:compile
+[INFO] |  +- org.apache.xbean:xbean-classloader:jar:3.7:compile
+[INFO] |  +- org.hibernate:hibernate-core:jar:4.3.11.Final:compile
+[INFO] |  +- antlr:antlr:jar:2.7.7:compile
+[INFO] |  +- org.jboss:jandex:jar:1.1.0.Final:compile
+[INFO] |  +- org.mindrot:jbcrypt:jar:0.3m:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.6.1:compile
+[INFO] |  +- org.quartz-scheduler:quartz:jar:2.2.1:compile
+[INFO] |  +- c3p0:c3p0:jar:0.9.1.1:compile
+[INFO] |  \- org.apache.commons:commons-collections4:jar:4.0:compile
+[INFO] +- junit:junit:jar:4.12:test
+[INFO] |  \- org.hamcrest:hamcrest-core:jar:1.3:test
+[INFO] +- com.h2database:h2:jar:1.3.170:test
+[INFO] +- org.codehaus.btm:btm:jar:2.1.3:test
+[INFO] |  \- javax.transaction:jta:jar:1.1:test
+[INFO] \- com.jolbox:bonecp:jar:0.8.0.RELEASE:test
+[INFO]    \- com.google.guava:guava:jar:15.0:test
 ```
