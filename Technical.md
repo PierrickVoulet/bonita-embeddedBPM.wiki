@@ -46,7 +46,7 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 
 ## Dependencies
 
-* Static dependency tree
+* Mandatory dependencies
 
 These dependencies come from the Bonita Engine and Client libraries and cannot be easily removed. As any Java integration of a library into an application, it may come with conflict(s) as multiple versions of same libraries could be required to execute. Libraries are backward compatible so the main type of conflict that can occur is if the application integrating the Bonita Embedded Engine use an older version of a library that Bonita also uses on its side.
 
@@ -118,7 +118,9 @@ org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
    \- org.apache.commons:commons-collections4:jar:4.0:compile
 ```
 
-* Flexible dependency tree: these dependencies (DB driver(s), Data Source(s) and Transaction Manager) are mandatory to run the Bonita Engine. But they are flexible because they can chosen depending on the integration that want to be achieved. This following list is just an example based on the choices we made for the sample applications provided in this project.
+* Flexible dependencies
+
+These dependencies (DB driver(s), Data Source(s) and Transaction Manager) are mandatory to run the Bonita Engine. But they are flexible because they can chosen depending on the integration that want to be achieved. This following list is just an example based on the choices we made for the sample applications provided in this project.
 
 ```
 +- com.h2database:h2:jar:1.3.170:test
