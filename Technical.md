@@ -46,13 +46,19 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 
 ## Dependencies
 
-* Static dependency tree: these dependencies come from the Bonita Engine and Client libraries and cannot be easily removed. As any Java integration of a library into an application, it may come with conflict(s) as multiple versions of same libraries could be required to execute. Libraries are backward compatible so the main type of conflict that can occur is if the application integrating the Bonita Embedded Engine use an older version of a library that Bonita also uses on its side.
+* Static dependency tree
+
+These dependencies come from the Bonita Engine and Client libraries and cannot be easily removed. As any Java integration of a library into an application, it may come with conflict(s) as multiple versions of same libraries could be required to execute. Libraries are backward compatible so the main type of conflict that can occur is if the application integrating the Bonita Embedded Engine use an older version of a library that Bonita also uses on its side.
 
 **Remove dependencies**: Bonita consolidates the dependencies removing/replacing with custom implementation or lightweight ones.
 
-**Shading**: removing all dependencies is not likely. In the case of a conflict, it is possible to shade a specific namespace to allow cohabitation of make multiple versions of a same class. This project does not do any shading as it is a case by case need and solution. [Here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
+**Shading**:
 
-**Launch any Bonita related execution in independent Class Loader/JVM**:
+Removing all dependencies is not likely. In the case of a conflict, it is possible to shade a specific namespace to allow cohabitation of make multiple versions of a same class. This project does not do any shading as it is a case by case need and solution. [Here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
+
+**Launch any Bonita related execution in independent Class Loader or JVM**:
+
+This could be a mode of execution proposed by the Bonita Embedded BPM that would launch any code depending on the Bonita Embedded BPM library from an isolated Class Loader avoiding any conflict with the developed application.
 
 ```
 org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
