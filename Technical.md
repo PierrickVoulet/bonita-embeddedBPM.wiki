@@ -48,7 +48,7 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 * Conflict management
     + (short-term) Shading
     + (long-term) Lower number of dependencies
-* Listing (session in progress)
+* Listing
 
 ```
 +- org.bonitasoft.engine:bonita-client:jar:7.6.3:compile
