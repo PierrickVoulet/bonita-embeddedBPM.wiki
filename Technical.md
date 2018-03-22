@@ -46,17 +46,19 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 
 ## Dependencies
 
-* Mandatory dependencies
+### Mandatory dependencies
 
 These dependencies come from the Bonita Engine and Client libraries and cannot be removed. As any Java integration of a library into an application, it may come with conflict(s) as multiple versions of the same libraries could be required to execute a single application. Any professional library is backward compatible so the main type of conflict that may occur is if the application integrating the Bonita Embedded Engine uses an older version of libraries than Bonita uses on its side.
 
-**Remove dependencies**: Bonita continuously consolidates the dependencies and may reduce its blueprint replacing with custom implementation or lightweight ones in future.
+**Remove dependencies**
 
-**Shading**:
+Bonita continuously consolidates the dependencies and may reduce its blueprint replacing with custom implementation or lightweight ones in future.
+
+**Shading**
 
 In the case of a conflict, one solution can be to shade related namespace(s) allowing cohabitation of multiple versions from the Bonita Embedded BPM library build provided in this project and/or from the application where it is integrated. Shading is a case by case solution, you can leverage Maven plugin for example in a application build to do so as documented [here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
 
-**Launch any Bonita related execution in independent Class Loader or JVM**:
+**Launch any Bonita related execution in independent Class Loader or JVM**
 
 This is not implemented yet but the idea is to provide a mode of execution in the Bonita Embedded BPM library that would launch any code depending on the Bonita Embedded BPM library from an isolated Class Loader avoiding any conflict with the application where it is integrated.
 
@@ -118,7 +120,7 @@ org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
    \- org.apache.commons:commons-collections4:jar:4.0:compile
 ```
 
-* Flexible dependencies
+### Flexible dependencies
 
 These dependencies (DB driver(s), Data Source(s) and Transaction Manager) are mandatory to run the Bonita Engine. But they are flexible because they can chosen depending on the integration that want to be achieved. This following list is just an example based on the choices we made for the sample applications provided in this project.
 
