@@ -45,7 +45,14 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 # Known issues
 
 ## Dependencies
-* Static dependency tree: these dependencies come from the Bonita Engine and Client libraries and cannot be easily removed.
+
+* Static dependency tree: these dependencies come from the Bonita Engine and Client libraries and cannot be easily removed. As any Java integration of a library into an application, it may come with conflict(s) as multiple versions of same libraries could be required to execute. Libraries are backward compatible so the main type of conflict that can occur is if the application integrating the Bonita Embedded Engine use an older version of a library that Bonita also uses on its side.
+
+**Remove dependencies**: Bonita consolidates the dependencies removing/replacing with custom implementation or lightweight ones.
+
+**Shading**: removing all dependencies is not likely. In the case of a conflict, it is possible to shade a specific namespace to allow cohabitation of make multiple versions of a same class. This project does not do any shading as it is a case by case need and solution. [Here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
+
+**Launch any Bonita related execution in independent Class Loader/JVM**:
 
 ```
 org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
@@ -104,15 +111,6 @@ org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
 |  +- c3p0:c3p0:jar:0.9.1.1:compile
    \- org.apache.commons:commons-collections4:jar:4.0:compile
 ```
-    + Conflict management
-
-Integration of a Java library into an application always comes with potential conflict as multiple versions of the same library could be needed. Libraries are backward compatible and
-
-**Remove dependencies**: Bonita consolidates the dependencies removing/replacing with custom implementation or lightweight ones.
-
-**Shading**: removing all dependencies is not likely. In the case of a conflict, it is possible to shade a specific namespace to allow cohabitation of make multiple versions of a same class. This project does not do any shading as it is a case by case need and solution. [Here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
-
-**Launch any Bonita related execution in independent Class Loader/JVM**:
 
 * Flexible dependency tree: these dependencies (DB driver(s), Data Source(s) and Transaction Manager) are mandatory to run the Bonita Engine. But they are flexible because they can chosen depending on the integration that want to be achieved. This following list is just an example based on the choices we made for the sample applications provided in this project.
 
