@@ -21,10 +21,10 @@
 
 # Developed resources
 
-[bonita-embedded-bpm](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/bonita-embedded-bpm) module
+[bonita-embedded-bpm](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/bonita-embedded-bpm) library
 
-* Contains all dependencies (see issues)
-* Regroup extra development to ease the integration in any Custom Application
+* Depends on Bonita Engine & Client libraries provided by Bonita
+* Regroup extra development to ease the integration in any custom application
 
 # Limitations
 
