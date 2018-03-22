@@ -60,9 +60,9 @@ In the case of a conflict, one solution can be to shade related namespace(s) all
 
 **Isolate any Bonita related execution**
 
-This is not implemented yet but the idea is to provide a mode of execution in the Bonita Embedded BPM library that would launch any code depending on the Bonita Embedded BPM library from an isolated Class Loader avoiding any conflict with the application where it is integrated. The main options include the use of Java Plugin, custom Class Loader or multiple JVM processes.
+This is not implemented yet but the idea is to provide a mode of execution that would launch any code depending on the Bonita Embedded BPM library from an isolated space avoiding any conflict with the application where it is integrated. The main options include the use of bundles, custom class loaders or multiple JVM processes.
 
-The custom class loader and multiple JVM processes options seems error-prone and limited. The best candidate for such integration would be OSGi but Java 9 also introduces the JPMS which could be a simplier solution in near future.
+The use of custom class loaders or multiple JVM processes seems error-prone and limited. The best candidate for such integration would be the use of bundles using OSGi or JPMS (Java 9). It is good to note that OSGi is the most mature and integrates pretty well with Spring.
 
 ```
 org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
