@@ -50,6 +50,7 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
     + (long-term) Lower number of dependencies
 * Listing (session in progress)
 
+```
 +- org.bonitasoft.engine:bonita-client:jar:7.6.3:compile
 |  +- org.apache.httpcomponents:httpclient:jar:4.5.2:compile
 |  +- org.apache.httpcomponents:httpcore:jar:4.4.4:compile
@@ -111,3 +112,4 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
 +- junit:junit:jar:4.12:compile
 |  \- org.hamcrest:hamcrest-core:jar:1.3:compile
 \- com.h2database:h2:jar:1.3.170:test
+```
