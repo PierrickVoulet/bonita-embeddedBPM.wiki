@@ -50,7 +50,8 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
     + (long-term) Lower number of dependencies
 * Listing (session in progress)
 
-|--Name--|--Best way to hanlde--|
+|Name|Best way to handle|
+|:-------------:|:-------------|
 |bonita-client-7.6.3.jar||
 |httpclient-4.5.2.jar||
 |httpcore-4.4.4.jar||
