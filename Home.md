@@ -4,9 +4,9 @@ This repository is home to Bonita EmbeddedBPM project which aims to provide suit
 
 You will find more details in other pages:
 
-* [Technical](/Technical)
-* [Integration samples](Samples)
-* [Tutorials](Tutorials)
+* [Technical](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Technical)
+* [Integration samples](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Samples)
+* [Tutorials](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Tutorials)
 
 ## Architecture challenges
 
