@@ -58,9 +58,11 @@ Bonita continuously consolidates the dependencies and may reduce its blueprint r
 
 In the case of a conflict, one solution can be to shade related namespace(s) allowing cohabitation of multiple versions from the Bonita Embedded BPM library build provided in this project and/or from the application where it is integrated. Shading is a case by case solution, you can leverage Maven plugin for example in a application build to do so as documented [here](https://maven.apache.org/plugins/maven-shade-plugin/) is the Maven plugin you can use to do so in your application.
 
-**Launch any Bonita related execution in independent Class Loader or JVM**
+**Launch any Bonita related execution in independent Plugin / Class Loader / JVM instance**
 
 This is not implemented yet but the idea is to provide a mode of execution in the Bonita Embedded BPM library that would launch any code depending on the Bonita Embedded BPM library from an isolated Class Loader avoiding any conflict with the application where it is integrated.
+
+The main framework for such integration is OSGi but Java 9 also introduces the JPMS which could be a simplier solution in future.
 
 ```
 org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
