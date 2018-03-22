@@ -104,7 +104,6 @@ org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
 |  +- c3p0:c3p0:jar:0.9.1.1:compile
    \- org.apache.commons:commons-collections4:jar:4.0:compile
 ```
-
     + Conflict management
 
 Integration of a Java library into an application always comes with potential conflict as multiple versions of the same library could be needed. Libraries are backward compatible and
