@@ -4,4 +4,3 @@ You will find more details in other pages:
 
 * [Technical](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Technical)
 * [Integration samples](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Samples)
-* [Tutorials](/PierrickVouletBonitasoft/bonita-embeddedBPM/wiki/Tutorials)
