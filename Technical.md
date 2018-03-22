@@ -50,64 +50,64 @@ The limitations are the usual ones, nothing specific to EmbeddedBPM. By default 
     + (long-term) Lower number of dependencies
 * Listing (session in progress)
 
-|Name|Best way to handle|
-|:-------------:|:-------------|
-|bonita-client-7.6.3.jar||
-|httpclient-4.5.2.jar||
-|httpcore-4.4.4.jar||
-|commons-logging-1.2.jar||
-|xstream-1.4.10.jar||
-|xmlpull-1.1.3.1.jar||
-|xpp3_min-1.1.4c.jar||
-|httpmime-4.5.2.jar||
-|commons-codec-1.7.jar||
-|bonita-common-7.6.3.jar||
-|bonita-server-7.6.3.jar||
-|commons-beanutils-1.9.2.jar||
-|commons-collections-3.2.2.jar||
-|jackson-databind-2.9.0.jar||
-|jackson-annotations-2.9.0.jar||
-|jackson-core-2.9.0.jar||
-|platform-setup-7.6.3.jar||
-|logback-classic-1.1.3.jar||
-|logback-core-1.1.3.jar||
-|spring-tx-4.3.7.RELEASE.jar||
-|spring-jdbc-4.3.7.RELEASE.jar||
-|commons-cli-1.2.jar||
-|platform-resources-7.6.3.jar||
-|commons-io-2.5.jar||
-|spring-context-4.3.7.RELEASE.jar||
-|spring-aop-4.3.7.RELEASE.jar||
-|spring-beans-4.3.7.RELEASE.jar||
-|spring-expression-4.3.7.RELEASE.jar||
-|groovy-all-2.4.4.jar||
-|commons-fileupload-1.2.2.jar||
-|spring-core-4.3.7.RELEASE.jar||
-|hibernate-entitymanager-4.3.11.Final.jar||
-|jboss-logging-3.1.3.GA.jar||
-|jboss-logging-annotations-1.2.0.Beta1.jar||
-|dom4j-1.6.1.jar||
-|xml-apis-1.0.b2.jar||
-|hibernate-commons-annotations-4.0.5.Final.jar||
-|hibernate-jpa-2.1-api-1.0.0.Final.jar||
-|commons-lang3-3.3.2.jar||
-|jaxb-xjc-2.2.7.jar||
-|jaxb-core-2.2.7.jar||
-|istack-commons-runtime-2.16.jar||
-|ecj-4.6.1.jar||
-|javassist-3.18.1-GA.jar||
-|ehcache-core-2.4.7.jar||
-|xbean-classloader-3.7.jar||
-|hibernate-core-4.3.11.Final.jar||
-|antlr-2.7.7.jar||
-|jandex-1.1.0.Final.jar||
-|jbcrypt-0.3m.jar||
-|slf4j-api-1.6.1.jar||
-|quartz-2.2.1.jar||
-|c3p0-0.9.1.1.jar||
-|commons-collections4-4.0.jar||
-|btm-2.1.3.jar||
-|jta-1.1.jar||
-|bonecp-0.8.0.RELEASE.jar||
-|guava-15.0.jar||
-|h2-1.3.170.jar||
++- org.bonitasoft.engine:bonita-client:jar:7.6.3:compile
+|  +- org.apache.httpcomponents:httpclient:jar:4.5.2:compile
+|  +- org.apache.httpcomponents:httpcore:jar:4.4.4:compile
+|  +- commons-logging:commons-logging:jar:1.2:compile
+|  +- com.thoughtworks.xstream:xstream:jar:1.4.10:compile
+|  +- xmlpull:xmlpull:jar:1.1.3.1:compile
+|  +- xpp3:xpp3_min:jar:1.1.4c:compile
+|  +- org.apache.httpcomponents:httpmime:jar:4.5.2:compile
+|  +- commons-codec:commons-codec:jar:1.7:compile
+|  \- org.bonitasoft.engine:bonita-common:jar:7.6.3:compile
++- org.bonitasoft.engine:bonita-server:jar:7.6.3:compile
+|  +- commons-beanutils:commons-beanutils:jar:1.9.2:compile
+|  +- commons-collections:commons-collections:jar:3.2.2:compile
+|  +- com.fasterxml.jackson.core:jackson-databind:jar:2.9.0:compile
+|  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.9.0:compile
+|  +- com.fasterxml.jackson.core:jackson-core:jar:2.9.0:compile
+|  +- org.bonitasoft.platform:platform-setup:jar:7.6.3:compile
+|  +- ch.qos.logback:logback-classic:jar:1.1.3:compile
+|  +- ch.qos.logback:logback-core:jar:1.1.3:compile
+|  +- org.springframework:spring-tx:jar:4.3.7.RELEASE:compile
+|  +- org.springframework:spring-jdbc:jar:4.3.7.RELEASE:compile
+|  +- commons-cli:commons-cli:jar:1.2:compile
+|  +- org.bonitasoft.platform:platform-resources:jar:7.6.3:compile
+|  +- commons-io:commons-io:jar:2.5:compile
+|  +- org.springframework:spring-context:jar:4.3.7.RELEASE:compile
+|  +- org.springframework:spring-aop:jar:4.3.7.RELEASE:compile
+|  +- org.springframework:spring-beans:jar:4.3.7.RELEASE:compile
+|  +- org.springframework:spring-expression:jar:4.3.7.RELEASE:compile
+|  +- org.codehaus.groovy:groovy-all:jar:2.4.4:compile
+|  +- commons-fileupload:commons-fileupload:jar:1.2.2:compile
+|  +- org.springframework:spring-core:jar:4.3.7.RELEASE:compile
+|  +- org.hibernate:hibernate-entitymanager:jar:4.3.11.Final:compile
+|  +- org.jboss.logging:jboss-logging:jar:3.1.3.GA:compile
+|  +- org.jboss.logging:jboss-logging-annotations:jar:1.2.0.Beta1:compile
+|  +- dom4j:dom4j:jar:1.6.1:compile
+|  +- xml-apis:xml-apis:jar:1.0.b2:compile
+|  +- org.hibernate.common:hibernate-commons-annotations:jar:4.0.5.Final:compile
+|  +- org.hibernate.javax.persistence:hibernate-jpa-2.1-api:jar:1.0.0.Final:compile
+|  +- org.apache.commons:commons-lang3:jar:3.3.2:compile
+|  +- com.sun.xml.bind:jaxb-xjc:jar:2.2.7:compile
+|  +- com.sun.xml.bind:jaxb-core:jar:2.2.7:compile
+|  +- com.sun.istack:istack-commons-runtime:jar:2.16:compile
+|  +- org.eclipse.jdt.core.compiler:ecj:jar:4.6.1:compile
+|  +- org.javassist:javassist:jar:3.18.1-GA:compile
+|  +- net.sf.ehcache:ehcache-core:jar:2.4.7:compile
+|  +- org.apache.xbean:xbean-classloader:jar:3.7:compile
+|  +- org.hibernate:hibernate-core:jar:4.3.11.Final:compile
+|  +- antlr:antlr:jar:2.7.7:compile
+|  +- org.jboss:jandex:jar:1.1.0.Final:compile
+|  +- org.mindrot:jbcrypt:jar:0.3m:compile
+|  +- org.slf4j:slf4j-api:jar:1.6.1:compile
+|  +- org.quartz-scheduler:quartz:jar:2.2.1:compile
+|  +- c3p0:c3p0:jar:0.9.1.1:compile
+|  \- org.apache.commons:commons-collections4:jar:4.0:compile
++- org.codehaus.btm:btm:jar:2.1.3:compile
+|  \- javax.transaction:jta:jar:1.1:compile
++- com.jolbox:bonecp:jar:0.8.0.RELEASE:compile
+|  \- com.google.guava:guava:jar:15.0:compile
++- junit:junit:jar:4.12:compile
+|  \- org.hamcrest:hamcrest-core:jar:1.3:compile
+\- com.h2database:h2:jar:1.3.170:test
