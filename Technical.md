@@ -30,7 +30,7 @@
 
 - REST API
 
-The REST API layer of Bonita is linked to the Bonita Portal Web Application. In the case of EmbeddedBPM, we do not always have a Web Application Server hosting. An extra analysis is required to see if it is possible to have this layer embedded and what would be the limitations.
+The REST API layer of Bonita comes with the Bonita Portal Web Application. When we integrate Bonita as Bonita Embedded BPM, there should not be any need of REST API access. If it is the case you may be trying to achieve another type of integration where the Bonita Engine and Bonita Portal Web Application are hosted separately as described in the official documentation [here](https://documentation.bonitasoft.com/bonita/7.6/two-main-types-of-deployment?searchRequest=integration#toc1) under the chapter 'Bonita Engine on a remote application server'.
 
 - Transaction Management
 
