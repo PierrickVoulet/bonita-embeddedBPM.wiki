@@ -62,7 +62,7 @@ In the case of a conflict, one solution can be to shade related namespace(s) all
 
 The idea is to provide a mode of execution that would launch any code depending on the Bonita Embedded BPM library from an isolated space avoiding any conflict with the application that relies on it. The main options could rely on bundles, custom class loaders, multiple JVMs or frameworks.
 
-The use of custom class loaders or multiple JVM processes seems error-prone and limited. The best candidates would be the use of bundles (OSGi or JPMS) or framework (Spring Boot).
+The use of custom class loaders or multiple JVM processes seems error-prone and limited. The best candidates would be the use of bundles (OSGi or JPMS) or framework (Spring Boot). If flexible enough, it could even embbed Web Server for the REST API for examples.
 
 ```
 org.bonitasoft.engine:bonita-embedded-bpm:jar:7.6.3
