@@ -30,7 +30,7 @@
 
 - REST API
 
-The REST API layer of Bonita comes with the Bonita Portal Web Application. When we integrate Bonita as Bonita Embedded BPM, there should not be any need of REST API access. If it is the case you may be trying to achieve another type of integration where the Bonita Engine and Bonita Portal Web Application are hosted separately as described in the official documentation [here](https://documentation.bonitasoft.com/bonita/7.6/two-main-types-of-deployment?searchRequest=integration#toc1) under the chapter 'Bonita Engine on a remote application server'.
+The REST API layer of Bonita comes with the Bonita Portal Web Application. When we integrate Bonita as Bonita Embedded BPM, there should not be any need of REST API access. If it is the case you may be trying to achieve another type of integration where the Bonita Engine and Bonita Portal Web Application are hosted separately as described in the official documentation [here](https://documentation.bonitasoft.com/bonita/7.6/two-main-types-of-deployment?searchRequest=integration#toc1) under the chapter `Bonita Engine on a remote application server`.
 
 - Transaction Management
 
