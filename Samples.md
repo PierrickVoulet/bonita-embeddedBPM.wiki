@@ -1,2 +1,1 @@
 - [sample-app](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/sample-app) module: example of how to integrate EmbeddedBPM into a basic Custom Application
-- [sample-web-app](https://github.com/PierrickVouletBonitasoft/bonita-embeddedBPM/tree/master/sample-app) module: example of how to integrate EmbeddedBPM into a basic Web Application.
